@@ -1,0 +1,31 @@
+# CerolingoBM
+
+> Cross-platform desktop bot manager for Duolingo written in Rust (Tauri). Automates account creation, multi-account XP farming, and interactive lesson solving without requiring Node.js, Python, or Playwright.
+
+- Website: https://ancymon.dev/CerolingoBM/
+- Privacy Policy: https://ancymon.dev/CerolingoBM/privacy
+- GitHub: https://github.com/ancym0n/CerolingoBM
+- Latest Release: https://github.com/ancym0n/CerolingoBM/releases/latest
+- Author: [ancymon](https://ancymon.dev/)
+
+## Features
+
+- Account Creator: Automatically registers Duolingo accounts via Chrome DevTools Protocol with custom username prefixes, email domains, and optional 10-lesson leaderboard qualification.
+- XP Farming: Farms XP across saved accounts using either Legit mode (real lessons via the Cerolingo mod menu) or fast practice-session API mode.
+- Auto Solver: Launches interactive Duolingo sessions with the latest Cerolingo mod menu fetched from GitHub.
+- Account Manager: Stores and opens local `email:password:cookie` credentials in `logs/accounts.txt`.
+- Hidden & CLI Modes: Optional headless/background browser runs and full CLI subcommands (`create`, `farm`, `solve`, `update-solver`).
+- Release Updates: Optional notifications when a newer build is published on GitHub.
+
+## Platforms & Architecture
+
+- Supported OS: Windows (64-bit `.exe` installer) and Linux (64-bit `.AppImage`).
+- Runtime: Single Rust/Tauri binary controlling Chrome, Chromium, or Edge directly over Chrome DevTools Protocol (downloads a local Chrome for Testing automatically if no browser is installed).
+
+## Privacy
+
+- Runs 100% locally with zero analytics or telemetry; settings and accounts stay on disk and are only used to talk to Duolingo.
+
+## Related
+
+- Standalone browser extension: [Cerolingo](https://ancymon.dev/Cerolingo/) ([llms.txt](https://ancymon.dev/Cerolingo/llms.txt))
